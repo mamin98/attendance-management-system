@@ -1,0 +1,69 @@
+<div class="page-header">
+  <h1>Employees</h1>
+  <button mat-flat-button color="primary" (click)="onAdd()">
+    <mat-icon>add</mat-icon>
+    Add Employee
+  </button>
+</div>
+
+<mat-form-field appearance="outline" class="search-field">
+  <mat-label>Search</mat-label>
+  <input matInput [(ngModel)]="searchTerm" (ngModelChange)="onSearchChange()" placeholder="Name..." />
+  <mat-icon matSuffix>search</mat-icon>
+</mat-form-field>
+
+@if (loading) {
+  <app-loading-spinner></app-loading-spinner>
+} @else {
+  <table mat-table [dataSource]="employees" class="mat-elevation-z2 full-width">
+    <ng-container matColumnDef="nameEnglish">
+      <th mat-header-cell *matHeaderCellDef>Name (EN)</th>
+      <td mat-cell *matCellDef="let e">{{ e.nameEnglish }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="nameArabic">
+      <th mat-header-cell *matHeaderCellDef>Name (AR)</th>
+      <td mat-cell *matCellDef="let e">{{ e.nameArabic }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="email">
+      <th mat-header-cell *matHeaderCellDef>Email</th>
+      <td mat-cell *matCellDef="let e">{{ e.email }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="role">
+      <th mat-header-cell *matHeaderCellDef>Role</th>
+      <td mat-cell *matCellDef="let e">{{ e.role }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="departments">
+      <th mat-header-cell *matHeaderCellDef>Departments</th>
+      <td mat-cell *matCellDef="let e">
+        {{ getDepartmentNames(e) }}
+      </td>
+    </ng-container>
+
+    <ng-container matColumnDef="actions">
+      <th mat-header-cell *matHeaderCellDef>Actions</th>
+      <td mat-cell *matCellDef="let e">
+        <button mat-icon-button (click)="onEdit(e)" aria-label="Edit">
+          <mat-icon>edit</mat-icon>
+        </button>
+        <button mat-icon-button color="warn" (click)="onDeactivate(e)" aria-label="Deactivate">
+          <mat-icon>person_off</mat-icon>
+        </button>
+      </td>
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+  </table>
+
+  <mat-paginator
+    [length]="totalCount"
+    [pageSize]="pageSize"
+    [pageIndex]="page - 1"
+    [pageSizeOptions]="[10, 25, 50]"
+    (page)="onPageChange($event)">
+  </mat-paginator>
+}

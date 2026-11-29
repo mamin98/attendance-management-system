@@ -1,0 +1,16 @@
+@if (authService.isLoggedIn()) {
+  <mat-toolbar color="primary">
+    <span>Attendance System</span>
+    <span class="spacer"></span>
+    <a mat-button routerLink="/employees">Employees</a>
+    <a mat-button routerLink="/departments">Departments</a>
+    <span class="user-name">{{ tokenStorage.getUserName() }}</span>
+    <button mat-icon-button (click)="onLogout()" aria-label="Logout">
+      <mat-icon>logout</mat-icon>
+    </button>
+  </mat-toolbar>
+}
+
+<div class="content">
+  <router-outlet></router-outlet>
+</div>

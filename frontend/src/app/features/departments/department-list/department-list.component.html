@@ -1,0 +1,62 @@
+<div class="page-header">
+  <h1>Departments</h1>
+  <button mat-flat-button color="primary" (click)="onAdd()">
+    <mat-icon>add</mat-icon>
+    Add Department
+  </button>
+</div>
+
+<mat-form-field appearance="outline" class="search-field">
+  <mat-label>Search</mat-label>
+  <input matInput [(ngModel)]="searchTerm" (ngModelChange)="onSearchChange()" placeholder="Name..." />
+  <mat-icon matSuffix>search</mat-icon>
+</mat-form-field>
+
+@if (loading) {
+  <app-loading-spinner></app-loading-spinner>
+} @else {
+  <table mat-table [dataSource]="departments" class="mat-elevation-z2 full-width">
+    <ng-container matColumnDef="nameEnglish">
+      <th mat-header-cell *matHeaderCellDef>Name (EN)</th>
+      <td mat-cell *matCellDef="let d">{{ d.nameEnglish }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="nameArabic">
+      <th mat-header-cell *matHeaderCellDef>Name (AR)</th>
+      <td mat-cell *matCellDef="let d">{{ d.nameArabic }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="manager">
+      <th mat-header-cell *matHeaderCellDef>Manager</th>
+      <td mat-cell *matCellDef="let d">{{ managerName(d) }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="employeeCount">
+      <th mat-header-cell *matHeaderCellDef>Employees</th>
+      <td mat-cell *matCellDef="let d">{{ d.employeeCount }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="actions">
+      <th mat-header-cell *matHeaderCellDef>Actions</th>
+      <td mat-cell *matCellDef="let d">
+        <button mat-icon-button (click)="onEdit(d)" aria-label="Edit">
+          <mat-icon>edit</mat-icon>
+        </button>
+        <button mat-icon-button color="warn" (click)="onDelete(d)" aria-label="Delete">
+          <mat-icon>delete</mat-icon>
+        </button>
+      </td>
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+  </table>
+
+  <mat-paginator
+    [length]="totalCount"
+    [pageSize]="pageSize"
+    [pageIndex]="page - 1"
+    [pageSizeOptions]="[10, 25, 50]"
+    (page)="onPageChange($event)">
+  </mat-paginator>
+}
