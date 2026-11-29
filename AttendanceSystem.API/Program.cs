@@ -108,16 +108,21 @@ public class Program
 
             app.UseMiddleware<ExceptionMiddleware>();
 
-            app.UseHttpsRedirection();
+            if (!app.Environment.IsDevelopment())
+            {
+                app.UseHttpsRedirection();
+            }
+
+            app.UseRouting();
 
             app.UseAuthentication();
             app.UseAuthorization();
 
-            app.UseHangfireDashboardWithAuth();   
+            app.UseHangfireDashboardWithAuth();
 
             app.MapControllers();
             app.MapHealthChecks("/health");
-
+            
             await app.RunAsync();
         }
         catch (Exception ex)
