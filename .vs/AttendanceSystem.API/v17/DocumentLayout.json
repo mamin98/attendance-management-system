@@ -1,0 +1,996 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\@home\\AttendanceSystem\\attendance-management-system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|solutionrelative:attendancesystem.api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|solutionrelative:attendancesystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|solutionrelative:attendancesystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|solutionrelative:attendancesystem.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.api\\attendancesystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|solutionrelative:attendancesystem.api\\attendancesystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\services\\attendancerequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\services\\attendancerequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\interfaces\\iservices\\iattendancerequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\interfaces\\iservices\\iattendancerequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C633B4-BE0F-4B31-AF2C-A949B322893F}|AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.domain\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C633B4-BE0F-4B31-AF2C-A949B322893F}|AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj|solutionrelative:attendancesystem.domain\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\data\\seed\\dataseeder.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\data\\seed\\dataseeder.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.api\\logs\\log-20260702.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|solutionrelative:attendancesystem.api\\logs\\log-20260702.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\data\\migrations\\20260702140600_addshiftentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\data\\migrations\\20260702140600_addshiftentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.api\\controllers\\employeedepartmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|solutionrelative:attendancesystem.api\\controllers\\employeedepartmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|solutionrelative:attendancesystem.api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\repositories\\employeedepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\repositories\\employeedepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\repositories\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\repositories\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C633B4-BE0F-4B31-AF2C-A949B322893F}|AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.domain\\entities\\employeedepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C633B4-BE0F-4B31-AF2C-A949B322893F}|AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj|solutionrelative:attendancesystem.domain\\entities\\employeedepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\data\\configurations\\employeedepartmentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\data\\configurations\\employeedepartmentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.api\\controllers\\attachmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|solutionrelative:attendancesystem.api\\controllers\\attachmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\repositories\\attachmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\repositories\\attachmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\data\\context\\attendancedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\data\\context\\attendancedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\data\\migrations\\20260609123548_addpasswordhashtoemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\data\\migrations\\20260609123548_addpasswordhashtoemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\data\\configurations\\refreshtokenconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\data\\configurations\\refreshtokenconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\data\\configurations\\employeeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\data\\configurations\\employeeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\data\\configurations\\departmentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\data\\configurations\\departmentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\data\\configurations\\attendancerequestconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\data\\configurations\\attendancerequestconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C633B4-BE0F-4B31-AF2C-A949B322893F}|AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.domain\\attendancesystem.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{54C633B4-BE0F-4B31-AF2C-A949B322893F}|AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj|solutionrelative:attendancesystem.domain\\attendancesystem.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C633B4-BE0F-4B31-AF2C-A949B322893F}|AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.domain\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C633B4-BE0F-4B31-AF2C-A949B322893F}|AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj|solutionrelative:attendancesystem.domain\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\repositories\\attendancerequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\repositories\\attendancerequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.api\\controllers\\attendancerequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|solutionrelative:attendancesystem.api\\controllers\\attendancerequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C633B4-BE0F-4B31-AF2C-A949B322893F}|AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.domain\\entities\\attendancerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C633B4-BE0F-4B31-AF2C-A949B322893F}|AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj|solutionrelative:attendancesystem.domain\\entities\\attendancerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C633B4-BE0F-4B31-AF2C-A949B322893F}|AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C633B4-BE0F-4B31-AF2C-A949B322893F}|AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj|solutionrelative:attendancesystem.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\attendancesystem.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\attendancesystem.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Migrations\\20260516115722_MakeDepartmentManagerNullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AttendanceSystem.Infrastructure\\Data\\Migrations\\20260516115722_MakeDepartmentManagerNullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C633B4-BE0F-4B31-AF2C-A949B322893F}|AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.domain\\enums\\systemenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C633B4-BE0F-4B31-AF2C-A949B322893F}|AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj|solutionrelative:attendancesystem.domain\\enums\\systemenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.api\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|solutionrelative:attendancesystem.api\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.api\\responces\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA113B2A-55C4-414D-B339-4E0A14A498C2}|AttendanceSystem.API\\AttendanceSystem.API.csproj|solutionrelative:attendancesystem.api\\responces\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Abstractions\\IRepository\\IUnitOfWork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AttendanceSystem.Application\\Abstractions\\IRepository\\IUnitOfWork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Abstractions\\IRepository\\IGenericRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AttendanceSystem.Application\\Abstractions\\IRepository\\IGenericRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Abstractions\\IRepository\\IAttendanceRequestRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AttendanceSystem.Application\\Abstractions\\IRepository\\IAttendanceRequestRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.infrastructure\\data\\migrations\\20260611120620_addattendanceattachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DADC46-6B05-4AD1-AF62-7C388077DD04}|AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj|solutionrelative:attendancesystem.infrastructure\\data\\migrations\\20260611120620_addattendanceattachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Security\\JwtTokenGenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AttendanceSystem.Infrastructure\\Security\\JwtTokenGenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Security\\CurrentUserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AttendanceSystem.Infrastructure\\Security\\CurrentUserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\interfaces\\irepositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\interfaces\\irepositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\interfaces\\irepositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\interfaces\\irepositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\mappings\\departmentmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\mappings\\departmentmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\mappings\\employeemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\mappings\\employeemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\mappings\\attendancerequestmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\mappings\\attendancerequestmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\services\\attachmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\services\\attachmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\interfaces\\iservices\\iattachmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\interfaces\\iservices\\iattachmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\dtos\\attendancerequestdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\dtos\\attendancerequestdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\interfaces\\irepositories\\iattendancerequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\interfaces\\irepositories\\iattendancerequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\validators\\cases\\update\\attendancerequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\validators\\cases\\update\\attendancerequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|f:\\@home\\attendancesystem\\attendance-management-system\\attendancesystem.application\\validators\\cases\\create\\attendancerequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4163370C-1E48-44DB-827F-BEB72131ECB4}|AttendanceSystem.Application\\AttendanceSystem.Application.csproj|solutionrelative:attendancesystem.application\\validators\\cases\\create\\attendancerequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.API\\Controllers\\DepartmentController.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "AttendanceSystem.API\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T09:51:00.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "EmployeeMapping.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Mappings\\EmployeeMapping.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Mappings\\EmployeeMapping.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Mappings\\EmployeeMapping.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Mappings\\EmployeeMapping.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwBkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T22:32:17.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IAttendanceRequestService.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Interfaces\\IServices\\IAttendanceRequestService.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Interfaces\\IServices\\IAttendanceRequestService.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Interfaces\\IServices\\IAttendanceRequestService.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Interfaces\\IServices\\IAttendanceRequestService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:05:48.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AttendanceSystem.API.csproj",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\AttendanceSystem.API.csproj",
+              "RelativeDocumentMoniker": "AttendanceSystem.API\\AttendanceSystem.API.csproj",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\AttendanceSystem.API.csproj",
+              "RelativeToolTip": "AttendanceSystem.API\\AttendanceSystem.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-14T11:31:54.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Interfaces\\IRepositories\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Interfaces\\IRepositories\\IGenericRepository.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Interfaces\\IRepositories\\IGenericRepository.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Interfaces\\IRepositories\\IGenericRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvw8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:06:46.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Program.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.API\\Program.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Program.cs",
+              "RelativeToolTip": "AttendanceSystem.API\\Program.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAkwG4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:36:44.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\appsettings.json",
+              "RelativeDocumentMoniker": "AttendanceSystem.API\\appsettings.json",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\appsettings.json",
+              "RelativeToolTip": "AttendanceSystem.API\\appsettings.json",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwBwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-29T14:13:14.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DepartmentMapping.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Mappings\\DepartmentMapping.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Mappings\\DepartmentMapping.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Mappings\\DepartmentMapping.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Mappings\\DepartmentMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T12:07:30.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "AttendanceSystem.API\\Properties\\launchSettings.json",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "AttendanceSystem.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwBoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-29T14:02:07.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AttendanceRequestService.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Services\\AttendanceRequestService.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Services\\AttendanceRequestService.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Services\\AttendanceRequestService.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Services\\AttendanceRequestService.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAkwFYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:16:28.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Interfaces\\IRepositories\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Interfaces\\IRepositories\\IUnitOfWork.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Interfaces\\IRepositories\\IUnitOfWork.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Interfaces\\IRepositories\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIA4wAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:06:47.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.API\\Controllers\\EmployeeController.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "AttendanceSystem.API\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAjwAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T12:21:13.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\DependencyInjection.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T13:54:23.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "AttendanceRequestMapping.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Mappings\\AttendanceRequestMapping.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Mappings\\AttendanceRequestMapping.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Mappings\\AttendanceRequestMapping.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Mappings\\AttendanceRequestMapping.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T22:32:12.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAuwFUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T13:56:34.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeDepartmentsController.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Controllers\\EmployeeDepartmentsController.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.API\\Controllers\\EmployeeDepartmentsController.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Controllers\\EmployeeDepartmentsController.cs",
+              "RelativeToolTip": "AttendanceSystem.API\\Controllers\\EmployeeDepartmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T12:21:24.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "log-20260702.txt",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Logs\\log-20260702.txt",
+              "RelativeDocumentMoniker": "AttendanceSystem.API\\Logs\\log-20260702.txt",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Logs\\log-20260702.txt",
+              "RelativeToolTip": "AttendanceSystem.API\\Logs\\log-20260702.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-07-02T14:16:04.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Services\\DepartmentService.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAjwEgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T13:09:02.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DataSeeder.cs.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Seed\\DataSeeder.cs.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Data\\Seed\\DataSeeder.cs.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Seed\\DataSeeder.cs.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Data\\Seed\\DataSeeder.cs.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAjwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T16:37:13.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Department.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Domain\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Domain\\Entities\\Department.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Domain\\Entities\\Department.cs",
+              "RelativeToolTip": "AttendanceSystem.Domain\\Entities\\Department.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAmwDoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T16:18:19.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260702140600_AddShiftEntities.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Migrations\\20260702140600_AddShiftEntities.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Data\\Migrations\\20260702140600_AddShiftEntities.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Migrations\\20260702140600_AddShiftEntities.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Data\\Migrations\\20260702140600_AddShiftEntities.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAwC0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T14:06:02.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EmployeeDepartmentRepository.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Repositories\\EmployeeDepartmentRepository.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Repositories\\EmployeeDepartmentRepository.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Repositories\\EmployeeDepartmentRepository.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Repositories\\EmployeeDepartmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T12:20:08.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DepartmentRepository.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Repositories\\DepartmentRepository.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Repositories\\DepartmentRepository.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Repositories\\DepartmentRepository.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Repositories\\DepartmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T12:19:46.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAjwA4AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:04:45.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T13:55:51.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Services\\AuthService.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAjwCwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T15:59:39.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmployeeDepartmentConfiguration.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Configurations\\EmployeeDepartmentConfiguration.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Data\\Configurations\\EmployeeDepartmentConfiguration.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Configurations\\EmployeeDepartmentConfiguration.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Data\\Configurations\\EmployeeDepartmentConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T15:06:24.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmployeeDepartment.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Domain\\Entities\\EmployeeDepartment.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Domain\\Entities\\EmployeeDepartment.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Domain\\Entities\\EmployeeDepartment.cs",
+              "RelativeToolTip": "AttendanceSystem.Domain\\Entities\\EmployeeDepartment.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwBsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T14:16:43.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AttachmentService.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Services\\AttachmentService.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Services\\AttachmentService.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Services\\AttachmentService.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Services\\AttachmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:04:34.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AttachmentsController.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Controllers\\AttachmentsController.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.API\\Controllers\\AttachmentsController.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Controllers\\AttachmentsController.cs",
+              "RelativeToolTip": "AttendanceSystem.API\\Controllers\\AttachmentsController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:07:25.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20260611120620_AddAttendanceAttachment.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Migrations\\20260611120620_AddAttendanceAttachment.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Data\\Migrations\\20260611120620_AddAttendanceAttachment.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Migrations\\20260611120620_AddAttendanceAttachment.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Data\\Migrations\\20260611120620_AddAttendanceAttachment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T12:06:27.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AttachmentRepository.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Repositories\\AttachmentRepository.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Repositories\\AttachmentRepository.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Repositories\\AttachmentRepository.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Repositories\\AttachmentRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAD4vwYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:04:40.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AttendanceDbContext.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Context\\AttendanceDbContext.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Data\\Context\\AttendanceDbContext.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Context\\AttendanceDbContext.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Data\\Context\\AttendanceDbContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:30:31.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "IAttachmentService.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Interfaces\\IServices\\IAttachmentService.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Interfaces\\IServices\\IAttachmentService.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Interfaces\\IServices\\IAttachmentService.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Interfaces\\IServices\\IAttachmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:03:58.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260609123548_AddPasswordHashToEmployee.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Migrations\\20260609123548_AddPasswordHashToEmployee.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Data\\Migrations\\20260609123548_AddPasswordHashToEmployee.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Migrations\\20260609123548_AddPasswordHashToEmployee.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Data\\Migrations\\20260609123548_AddPasswordHashToEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T12:35:51.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RefreshTokenConfiguration.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Configurations\\RefreshTokenConfiguration.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Data\\Configurations\\RefreshTokenConfiguration.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Configurations\\RefreshTokenConfiguration.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Data\\Configurations\\RefreshTokenConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T15:06:27.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DepartmentConfiguration.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Configurations\\DepartmentConfiguration.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Data\\Configurations\\DepartmentConfiguration.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Configurations\\DepartmentConfiguration.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Data\\Configurations\\DepartmentConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T15:06:19.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AttendanceRequestConfiguration.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Configurations\\AttendanceRequestConfiguration.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Data\\Configurations\\AttendanceRequestConfiguration.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Configurations\\AttendanceRequestConfiguration.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Data\\Configurations\\AttendanceRequestConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T15:06:14.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EmployeeConfiguration.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Configurations\\EmployeeConfiguration.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Data\\Configurations\\EmployeeConfiguration.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Configurations\\EmployeeConfiguration.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Data\\Configurations\\EmployeeConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T15:04:40.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AttendanceRequestRepository.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Repositories\\AttendanceRequestRepository.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Repositories\\AttendanceRequestRepository.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Repositories\\AttendanceRequestRepository.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Repositories\\AttendanceRequestRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T13:55:31.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Domain\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Domain\\Entities\\Employee.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Domain\\Entities\\Employee.cs",
+              "RelativeToolTip": "AttendanceSystem.Domain\\Entities\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:19:18.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAowDUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:40:55.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AttendanceSystem.Domain.csproj",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj",
+              "RelativeDocumentMoniker": "AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj",
+              "RelativeToolTip": "AttendanceSystem.Domain\\AttendanceSystem.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-14T15:48:30.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AttendanceRequestController.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Controllers\\AttendanceRequestController.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.API\\Controllers\\AttendanceRequestController.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Controllers\\AttendanceRequestController.cs",
+              "RelativeToolTip": "AttendanceSystem.API\\Controllers\\AttendanceRequestController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwBMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:56:51.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "AttendanceRequestDtos.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\DTOs\\AttendanceRequestDtos.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\DTOs\\AttendanceRequestDtos.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\DTOs\\AttendanceRequestDtos.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\DTOs\\AttendanceRequestDtos.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAswDsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T22:14:54.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "IAttendanceRequestRepository.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Interfaces\\IRepositories\\IAttendanceRequestRepository.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Interfaces\\IRepositories\\IAttendanceRequestRepository.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Interfaces\\IRepositories\\IAttendanceRequestRepository.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Interfaces\\IRepositories\\IAttendanceRequestRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:13:46.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AttendanceRequest.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Domain\\Entities\\AttendanceRequest.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Domain\\Entities\\AttendanceRequest.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Domain\\Entities\\AttendanceRequest.cs",
+              "RelativeToolTip": "AttendanceSystem.Domain\\Entities\\AttendanceRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:00:56.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "JwtTokenGenerator.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Security\\JwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Security\\JwtTokenGenerator.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Security\\JwtTokenGenerator.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Security\\JwtTokenGenerator.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwCwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T15:36:33.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Domain\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Domain\\Common\\BaseEntity.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Domain\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "AttendanceSystem.Domain\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA8wAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T16:18:06.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CurrentUserService.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Security\\CurrentUserService.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Security\\CurrentUserService.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Security\\CurrentUserService.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Security\\CurrentUserService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T16:02:01.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AttendanceSystem.Infrastructure.csproj",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\AttendanceSystem.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-14T13:54:32.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20260516115722_MakeDepartmentManagerNullable.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Migrations\\20260516115722_MakeDepartmentManagerNullable.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Infrastructure\\Data\\Migrations\\20260516115722_MakeDepartmentManagerNullable.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Infrastructure\\Data\\Migrations\\20260516115722_MakeDepartmentManagerNullable.cs",
+              "RelativeToolTip": "AttendanceSystem.Infrastructure\\Data\\Migrations\\20260516115722_MakeDepartmentManagerNullable.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:57:25.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AttendanceRequestValidator.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Validators\\Cases\\Update\\AttendanceRequestValidator.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Validators\\Cases\\Update\\AttendanceRequestValidator.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Validators\\Cases\\Update\\AttendanceRequestValidator.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Validators\\Cases\\Update\\AttendanceRequestValidator.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAmwCkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T16:20:13.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SystemEnums.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Domain\\Enums\\SystemEnums.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Domain\\Enums\\SystemEnums.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Domain\\Enums\\SystemEnums.cs",
+              "RelativeToolTip": "AttendanceSystem.Domain\\Enums\\SystemEnums.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T16:19:42.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "AttendanceRequestValidator.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Validators\\Cases\\Create\\AttendanceRequestValidator.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Validators\\Cases\\Create\\AttendanceRequestValidator.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Validators\\Cases\\Create\\AttendanceRequestValidator.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Validators\\Cases\\Create\\AttendanceRequestValidator.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwDEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:57:17.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "ViewState": "AgIAACoAAAAAAAAAAAAtwDcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-05-15T15:18:21.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "APIResponse.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Responces\\APIResponse.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.API\\Responces\\APIResponse.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Responces\\APIResponse.cs",
+              "RelativeToolTip": "AttendanceSystem.API\\Responces\\APIResponse.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T13:00:43.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.API\\Middlewares\\ExceptionMiddleware.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.API\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "AttendanceSystem.API\\Middlewares\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T13:01:29.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Abstractions\\IRepository\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Abstractions\\IRepository\\IUnitOfWork.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Abstractions\\IRepository\\IUnitOfWork.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Abstractions\\IRepository\\IUnitOfWork.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T13:54:13.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Abstractions\\IRepository\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Abstractions\\IRepository\\IGenericRepository.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Abstractions\\IRepository\\IGenericRepository.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Abstractions\\IRepository\\IGenericRepository.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T13:51:51.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IAttendanceRequestRepository.cs",
+              "DocumentMoniker": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Abstractions\\IRepository\\IAttendanceRequestRepository.cs",
+              "RelativeDocumentMoniker": "AttendanceSystem.Application\\Abstractions\\IRepository\\IAttendanceRequestRepository.cs",
+              "ToolTip": "F:\\@home\\AttendanceSystem\\attendance-management-system\\AttendanceSystem.Application\\Abstractions\\IRepository\\IAttendanceRequestRepository.cs",
+              "RelativeToolTip": "AttendanceSystem.Application\\Abstractions\\IRepository\\IAttendanceRequestRepository.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T13:51:24.395Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
