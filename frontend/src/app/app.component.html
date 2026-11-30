@@ -1,16 +1,42 @@
-@if (authService.isLoggedIn()) {
-  <mat-toolbar color="primary">
-    <span>Attendance System</span>
-    <span class="spacer"></span>
-    <a mat-button routerLink="/employees">Employees</a>
-    <a mat-button routerLink="/departments">Departments</a>
-    <span class="user-name">{{ tokenStorage.getUserName() }}</span>
-    <button mat-icon-button (click)="onLogout()" aria-label="Logout">
-      <mat-icon>logout</mat-icon>
-    </button>
-  </mat-toolbar>
-}
+<mat-sidenav-container class="shell">
+  @if (authService.isLoggedIn()) {
+    <mat-sidenav mode="side" opened class="sidenav">
+      <div class="brand">Attendance System</div>
+      <mat-nav-list>
+        @for (group of visibleGroups; track group.title) {
+          <div mat-subheader>{{ group.title }}</div>
+          @for (link of group.links; track link.path) {
+            <a
+              mat-list-item
+              [routerLink]="link.path"
+              routerLinkActive="active-link"
+              [routerLinkActiveOptions]="{ exact: true }"
+            >
+              <mat-icon matListItemIcon>{{ link.icon }}</mat-icon>
+              <span matListItemTitle>{{ link.label }}</span>
+            </a>
+          }
+        }
+      </mat-nav-list>
+    </mat-sidenav>
+  }
 
-<div class="content">
-  <router-outlet></router-outlet>
-</div>
+  <mat-sidenav-content>
+    @if (authService.isLoggedIn()) {
+      <mat-toolbar>
+        <span class="spacer"></span>
+        <span class="user-name"
+          >{{ tokenStorage.getUserName() }} ({{
+            tokenStorage.getUserRole()
+          }})</span
+        >
+        <button mat-icon-button (click)="onLogout()" aria-label="Logout">
+          <mat-icon>logout</mat-icon>
+        </button>
+      </mat-toolbar>
+    }
+    <div class="content">
+      <router-outlet />
+    </div>
+  </mat-sidenav-content>
+</mat-sidenav-container>
