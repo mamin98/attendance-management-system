@@ -1,22 +1,26 @@
+using System.Reflection;
 using AttendanceSystem.Application;
 using AttendanceSystem.Domain;
+using MassTransit;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.ChangeTracking;
-using System.Reflection;
 
 namespace AttendanceSystem.Infrastructure;
 
 public class AttendanceDbContext : DbContext
 {
     private readonly ICurrentUserService _currentUserService;
-    public AttendanceDbContext(DbContextOptions<AttendanceDbContext> options,
-    ICurrentUserService currentUserService)
-    : base(options)
+
+    public AttendanceDbContext(
+        DbContextOptions<AttendanceDbContext> options,
+        ICurrentUserService currentUserService
+    )
+        : base(options)
     {
         _currentUserService = currentUserService;
     }
 
-    // DbSets    
+    // DbSets
     public DbSet<AttendanceRequest> AttendanceRequests { get; set; }
     public DbSet<Employee> Employees { get; set; }
     public DbSet<Department> Departments { get; set; }
@@ -36,23 +40,22 @@ public class AttendanceDbContext : DbContext
     public DbSet<SalaryStructure> SalaryStructures { get; set; }
     public DbSet<PayrollRecord> PayrollRecords { get; set; }
 
-
-
-    // Model Configurations    
+    // Model Configurations
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
 
-        modelBuilder.ApplyConfigurationsFromAssembly(
-            typeof(AttendanceDbContext).Assembly);
+        modelBuilder.ApplyConfigurationsFromAssembly(typeof(AttendanceDbContext).Assembly);
+        modelBuilder.AddInboxStateEntity();
+        modelBuilder.AddOutboxMessageEntity();
+        modelBuilder.AddOutboxStateEntity();
 
         ConfigureBaseEntity(modelBuilder);
 
         ApplyGlobalFilters(modelBuilder);
-
     }
 
-    // Base Entity Configuration    
+    // Base Entity Configuration
     private static void ConfigureBaseEntity(ModelBuilder modelBuilder)
     {
         foreach (var entityType in modelBuilder.Model.GetEntityTypes())
@@ -64,22 +67,18 @@ public class AttendanceDbContext : DbContext
             {
                 entity.HasKey(nameof(BaseEntity.Id));
 
-                entity.Property(nameof(BaseEntity.CreatedAt))
-                    .IsRequired();
+                entity.Property(nameof(BaseEntity.CreatedAt)).IsRequired();
 
-                entity.Property(nameof(BaseEntity.CreatedBy))
-                    .HasMaxLength(100);
+                entity.Property(nameof(BaseEntity.CreatedBy)).HasMaxLength(100);
 
-                entity.Property(nameof(BaseEntity.LastModifiedBy))
-                    .HasMaxLength(100);
+                entity.Property(nameof(BaseEntity.LastModifiedBy)).HasMaxLength(100);
 
-                entity.Property(nameof(BaseEntity.IsDeleted))
-                    .HasDefaultValue(false);
+                entity.Property(nameof(BaseEntity.IsDeleted)).HasDefaultValue(false);
             });
         }
     }
 
-    // Soft Delete Global Filters    
+    // Soft Delete Global Filters
     private static void ApplyGlobalFilters(ModelBuilder modelBuilder)
     {
         foreach (var entityType in modelBuilder.Model.GetEntityTypes())
@@ -88,23 +87,23 @@ public class AttendanceDbContext : DbContext
                 continue;
 
             var method = typeof(AttendanceDbContext)
-                .GetMethod(nameof(SetSoftDeleteFilter),
-                    BindingFlags.NonPublic | BindingFlags.Static)!
+                .GetMethod(
+                    nameof(SetSoftDeleteFilter),
+                    BindingFlags.NonPublic | BindingFlags.Static
+                )!
                 .MakeGenericMethod(entityType.ClrType);
 
-            method.Invoke(null, new object[] { modelBuilder });
+            method.Invoke(null, [modelBuilder]);
         }
     }
 
     private static void SetSoftDeleteFilter<TEntity>(ModelBuilder builder)
         where TEntity : BaseEntity
     {
-        builder.Entity<TEntity>()
-            .HasQueryFilter(x => !x.IsDeleted);
+        builder.Entity<TEntity>().HasQueryFilter(x => !x.IsDeleted);
     }
 
-    public override async Task<int> SaveChangesAsync(
-    CancellationToken cancellationToken = default)
+    public override async Task<int> SaveChangesAsync(CancellationToken cancellationToken = default)
     {
         ApplyAuditInformation();
 
@@ -113,8 +112,7 @@ public class AttendanceDbContext : DbContext
 
     private void ApplyAuditInformation()
     {
-        var entries = ChangeTracker
-            .Entries<BaseEntity>();
+        var entries = ChangeTracker.Entries<BaseEntity>();
 
         foreach (var entry in entries)
         {
@@ -122,17 +120,14 @@ public class AttendanceDbContext : DbContext
             {
                 entry.Entity.CreatedAt = DateTime.UtcNow;
 
-                entry.Entity.CreatedBy =
-                    _currentUserService.UserEmail;
+                entry.Entity.CreatedBy = _currentUserService.UserEmail;
             }
 
             if (entry.State == EntityState.Modified)
             {
-                entry.Entity.LastModifiedAt =
-                    DateTime.UtcNow;
+                entry.Entity.LastModifiedAt = DateTime.UtcNow;
 
-                entry.Entity.LastModifiedBy =
-                    _currentUserService.UserEmail;
+                entry.Entity.LastModifiedBy = _currentUserService.UserEmail;
             }
         }
     }
