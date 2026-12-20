@@ -1,11 +1,13 @@
 using AttendanceSystem.Domain;
+using MassTransit;
 
 namespace AttendanceSystem.Application;
 
 public class EmployeeService(
     IEmployeeDepartmentService employeeDepartmentService,
     IPasswordHasher passwordHasher,
-    IUnitOfWork unitOfWork) : IEmployeeService
+    IUnitOfWork unitOfWork,
+    IPublishEndpoint publishEndpoint) : IEmployeeService
 {
     readonly IEmployeeDepartmentService _employeeDepartmentService = employeeDepartmentService;
     readonly IPasswordHasher _passwordHasher = passwordHasher;
@@ -43,6 +45,7 @@ public class EmployeeService(
         Employee entity = dto.ToEntity();
 
         await _unitOfWork.EmployeeRepository.AddAsync(entity);
+        await publishEndpoint.Publish(entity.ToChangedEvent());
         await _unitOfWork.SaveChangesAsync();
 
         // if (dto.DepartmentIds.Count > 0)
@@ -69,6 +72,7 @@ public class EmployeeService(
         entity.Update(dto.Role, dto.NameEnglish, dto.NameArabic, dto.Email);
 
         _unitOfWork.EmployeeRepository.Update(entity);
+        await publishEndpoint.Publish(entity.ToChangedEvent());
         await _unitOfWork.SaveChangesAsync();
 
         // if (dto.DepartmentIds.Count > 0)
@@ -91,6 +95,7 @@ public class EmployeeService(
 
         entity.SoftDelete();
         _unitOfWork.EmployeeRepository.Update(entity);
+        await publishEndpoint.Publish(entity.ToChangedEvent());
         await _unitOfWork.SaveChangesAsync();
     }
 
