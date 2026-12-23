@@ -19,6 +19,23 @@ services:
     networks:
       - attendance-network
 
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: attendance-rabbitmq
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD}
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - attendance-network
+
   api:
     build:
       context: .
@@ -36,15 +53,60 @@ services:
       Smtp__Username: ${SMTP_USERNAME}
       Smtp__Password: ${SMTP_PASSWORD}
       Smtp__From: ${SMTP_USERNAME}
+      RabbitMq__Host: rabbitmq
+      RabbitMq__Username: ${RABBITMQ_USER}
+      RabbitMq__Password: ${RABBITMQ_PASSWORD}
       Cors__AllowedOrigins__0: ${FRONTEND_ORIGIN}
     ports:
-      - "8080:8080"
+      - "8081:8080"            # the gateway owns 8080 now
     volumes:
       - attendance-uploads:/app/Uploads
       - attendance-logs:/app/Logs
     depends_on:
       sqlserver:
         condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+    networks:
+      - attendance-network
+    restart: unless-stopped
+
+  payroll-service:
+    build:
+      context: .
+      dockerfile: services/Payroll.Service/Dockerfile
+    container_name: attendance-payroll
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__PayrollDb: "Server=sqlserver;Database=payroll;User Id=sa;Password=${SQL_SA_PASSWORD};TrustServerCertificate=True;"
+      Jwt__Key: ${JWT_KEY}
+      Jwt__Issuer: AttendanceSystem
+      Jwt__Audience: AttendanceSystemUsers
+      RabbitMq__Host: rabbitmq
+      RabbitMq__Username: ${RABBITMQ_USER}
+      RabbitMq__Password: ${RABBITMQ_PASSWORD}
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+    networks:
+      - attendance-network
+    restart: unless-stopped
+
+  gateway:
+    build:
+      context: .
+      dockerfile: gateway/Gateway/Dockerfile
+    container_name: attendance-gateway
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      Cors__AllowedOrigins__0: ${FRONTEND_ORIGIN}
+    ports:
+      - "8080:8080"
+    depends_on:
+      - api
+      - payroll-service
     networks:
       - attendance-network
     restart: unless-stopped
