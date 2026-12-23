@@ -1,14 +1,17 @@
 using AttendanceSystem.Domain;
+using MassTransit;
 
 namespace AttendanceSystem.Application;
 
-public class ShiftService(IUnitOfWork unitOfWork) : IShiftService
+public class ShiftService(IUnitOfWork unitOfWork, IPublishEndpoint publishEndpoint) : IShiftService
 {
     readonly IUnitOfWork _unitOfWork = unitOfWork;
 
     public async Task<PagedResult<ShiftDto>> GetAllWithPaginationAsync(ShiftSearchDto search)
     {
-        PagedResult<Shift> data = await _unitOfWork.ShiftRepository.GetAllWithPaginationAsync(search);
+        PagedResult<Shift> data = await _unitOfWork.ShiftRepository.GetAllWithPaginationAsync(
+            search
+        );
         return data.ToPagedDto(x => x.ToDto());
     }
 
@@ -26,12 +29,16 @@ public class ShiftService(IUnitOfWork unitOfWork) : IShiftService
 
     public async Task CreateAsync(CreateShiftDto dto)
     {
-        Shift shift = Shift.Create(dto.NameEnglish, dto.NameArabic, dto.StartDate, dto.EndDate, dto.GracePeriodMinutes);
+        Shift shift = dto.ToEntity();
 
         await _unitOfWork.ShiftRepository.AddAsync(shift);
 
-        await BuildDaysAndDetailsAsync(shift.Id, dto.Days);
+        (List<ShiftDay> days, List<ShiftDayDetail> details) = await BuildDaysAndDetailsAsync(
+            shift.Id,
+            dto.Days
+        );
 
+        await publishEndpoint.Publish(shift.ToChangedEvent(days, details));
         await _unitOfWork.SaveChangesAsync();
     }
 
@@ -40,15 +47,20 @@ public class ShiftService(IUnitOfWork unitOfWork) : IShiftService
         Shift? shift = await _unitOfWork.ShiftRepository.GetByIdAsync(id)
             ?? throw new NotFoundException("Shift not found");
 
-        shift.Update(dto.NameEnglish, dto.NameArabic, dto.StartDate, dto.EndDate, dto.GracePeriodMinutes);
+        shift = dto.UpdateEntity(shift);
         _unitOfWork.ShiftRepository.Update(shift);
 
-        IReadOnlyList<ShiftDay> existingDays = await _unitOfWork.ShiftDayRepository.GetByShiftIdAsync(id);
+        IReadOnlyList<ShiftDay> existingDays =
+            await _unitOfWork.ShiftDayRepository.GetByShiftIdAsync(id);
         if (existingDays.Count > 0)
             _unitOfWork.ShiftDayRepository.RemoveRange(existingDays);
 
-        await BuildDaysAndDetailsAsync(id, dto.Days);
+        (List<ShiftDay> days, List<ShiftDayDetail> details) = await BuildDaysAndDetailsAsync(
+            id,
+            dto.Days
+        );
 
+        await publishEndpoint.Publish(shift.ToChangedEvent(days, details));
         await _unitOfWork.SaveChangesAsync();
     }
 
@@ -58,6 +70,7 @@ public class ShiftService(IUnitOfWork unitOfWork) : IShiftService
             ?? throw new NotFoundException("Shift not found");
 
         _unitOfWork.ShiftRepository.Delete(entity);
+        await publishEndpoint.Publish(entity.ToChangedEvent([], []));
         await _unitOfWork.SaveChangesAsync();
     }
 
@@ -67,7 +80,8 @@ public class ShiftService(IUnitOfWork unitOfWork) : IShiftService
         if (!employeeExists)
             throw new NotFoundException("Employee not found");
 
-        IReadOnlyList<EmployeeShift> data = await _unitOfWork.EmployeeShiftRepository.GetByEmployeeIdAsync(employeeId);
+        IReadOnlyList<EmployeeShift> data =
+            await _unitOfWork.EmployeeShiftRepository.GetByEmployeeIdAsync(employeeId);
 
         return [.. data.Select(x => x.ToDto())];
     }
@@ -82,21 +96,32 @@ public class ShiftService(IUnitOfWork unitOfWork) : IShiftService
         if (!shiftExists)
             throw new NotFoundException("Shift not found");
 
-        EmployeeShift? active = await _unitOfWork.EmployeeShiftRepository.GetActiveByEmployeeIdAsync(dto.EmployeeId);
+        EmployeeShift? active =
+            await _unitOfWork.EmployeeShiftRepository.GetActiveByEmployeeIdAsync(dto.EmployeeId);
 
         if (active is not null)
         {
             active.Terminate(dto.StartDate);
             _unitOfWork.EmployeeShiftRepository.Update(active);
+            await publishEndpoint.Publish(active.ToChangedEvent());
         }
 
-        EmployeeShift assignment = EmployeeShift.Create(dto.EmployeeId, dto.ShiftId, dto.StartDate, dto.EndDate);
+        EmployeeShift assignment = EmployeeShift.Create(
+            dto.EmployeeId,
+            dto.ShiftId,
+            dto.StartDate,
+            dto.EndDate
+        );
 
         await _unitOfWork.EmployeeShiftRepository.AddAsync(assignment);
+        await publishEndpoint.Publish(assignment.ToChangedEvent());
         await _unitOfWork.SaveChangesAsync();
     }
 
-    private async Task BuildDaysAndDetailsAsync(Guid shiftId, List<CreateShiftDayDto> days)
+    private async Task<(
+        List<ShiftDay> Days,
+        List<ShiftDayDetail> Details
+    )> BuildDaysAndDetailsAsync(Guid shiftId, List<CreateShiftDayDto> days)
     {
         List<ShiftDay> shiftDays = [];
         List<ShiftDayDetail> shiftDayDetails = [];
@@ -106,10 +131,13 @@ public class ShiftService(IUnitOfWork unitOfWork) : IShiftService
             ShiftDay shiftDay = ShiftDay.Create(shiftId, dayDto.IsOffDay, dayDto.Day);
             shiftDays.Add(shiftDay);
 
-            if (dayDto.IsOffDay) continue;
+            if (dayDto.IsOffDay)
+                continue;
 
             foreach (CreateShiftDayDetailDto detailDto in dayDto.ShiftDayDetails)
-                shiftDayDetails.Add(ShiftDayDetail.Create(shiftId, shiftDay.Id, detailDto.FromTime, detailDto.ToTime));
+                shiftDayDetails.Add(
+                    ShiftDayDetail.Create(shiftId, shiftDay.Id, detailDto.FromTime, detailDto.ToTime)
+                );
         }
 
         if (shiftDays.Count > 0)
@@ -117,5 +145,7 @@ public class ShiftService(IUnitOfWork unitOfWork) : IShiftService
 
         if (shiftDayDetails.Count > 0)
             await _unitOfWork.ShiftDayDetailRepository.AddRangeAsync(shiftDayDetails);
+
+        return (shiftDays, shiftDayDetails);
     }
 }
